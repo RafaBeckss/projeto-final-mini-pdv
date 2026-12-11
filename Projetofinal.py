@@ -26,9 +26,3 @@ produtos = input("Temos: Placa de vídeo, Processador, Memória RAM, SSD, Fonte,
 
 
 
-
-
-
-
-
-
