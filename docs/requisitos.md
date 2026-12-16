@@ -8,7 +8,7 @@
 
 ###### **1. O que acontecerá se o cliente comprar três produtos diferentes?**
 
-Se o cliente comprar três produtos diferentes será identificado através do código e fará a soma dos mesmos.
+Se o cliente comprar três produtos diferentes será identificado através do código e fará a soma dos mesmos e se os produtos baterem o valor superior a R$100,00 será aplicado o desconto.
 
 
 
